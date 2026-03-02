@@ -82,7 +82,7 @@ vind-automation/
 
 - Docker Desktop (macOS/Windows) or Docker Engine (Linux)
 - **Enable containerd image store** (required by vind):
-  - **macOS/Windows**: Docker Desktop → Settings → General → ✅ *Use containerd for pulling and storing images*
+  - **macOS/Windows**: Docker Desktop → Settings → General → * *Use containerd for pulling and storing images*
   - **Linux**: run `make setup` — it configures this automatically
 
 ### 2. Install dependencies
@@ -191,7 +191,7 @@ kubectl get svc -n traefik traefik -o jsonpath='{.status.loadBalancer.ingress[0]
 
 ---
 
-## 🤝 Sharing the Cluster
+## Sharing the Cluster
 
 ```bash
 # Export kubeconfig
@@ -206,7 +206,7 @@ For cross-machine sharing, use `vcluster/vcluster-tailscale.yaml` — requires T
 
 ---
 
-## 💤 Pause / Resume
+##  Pause / Resume
 
 ```bash
 make pause  CLUSTER=my-dev   # Free Docker resources (containers stopped)
@@ -215,7 +215,7 @@ make resume CLUSTER=my-dev   # Restore the cluster
 
 ---
 
-## 🗑️ Cleanup
+##  Cleanup
 
 ```bash
 make destroy CLUSTER=my-dev   # Destroy one cluster
